@@ -13,6 +13,6 @@ coverage==7.2.7
 requests==2.31.0
 jira==3.5.2
 websockets==11.0.3
-openai
-python-dotenv
+openai==1.58.1
+python-dotenv==1.0.1
 psycopg2-binary==2.9.9
